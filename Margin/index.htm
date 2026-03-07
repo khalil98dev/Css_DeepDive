@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Margins Practice Activity</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+      }
+
+      /* Example 1: Margin Shorthand */
+      .box {
+        background-color: #e0f7fa; /* Light cyan background */
+        border: 1px solid #00796b; /* Teal border */
+        margin: 20px; /* 20px margin on all sides */
+        padding: 20px;
+      }
+
+      /* Example 2: Individual Margin Properties */
+      .para {
+        background-color: #ffecb3; /* Light yellow background */
+        border: 1px solid #fbc02d; /* Orange border */
+        margin-top: 30px;
+        margin-right: 40px;
+        margin-bottom: 30px;
+        margin-left: 40px;
+        padding: 10px;
+      }
+
+      /* Example 3: Negative Margins */
+      .negative {
+        background-color: #ffcdd2; /* Light red background */
+        border: 1px solid #e57373; /* Red border */
+        margin: -20px; /* Negative margin pulls the element closer or overlaps */
+        padding: 15px;
+      }
+
+      /* Example 4: Auto Margins for Centering */
+      .center-button {
+        display: block;
+        width: 200px; /* Set a width to enable centering */
+        background-color: #c5cae9; /* Light purple-blue background */
+        margin: 20px auto; /* 20px vertical margin, auto horizontal margins center the element */
+        padding: 10px;
+        text-align: center;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Margins Practice Activity</h1>
+
+    <!-- Using margin shorthand -->
+    <div class="box">
+      This div uses margin shorthand (20px on all sides) for uniform spacing.
+    </div>
+
+    <!-- Using individual margin properties -->
+    <p class="para">
+      This paragraph uses individual margin values: 30px for top and bottom, and
+      40px for left and right.
+    </p>
+
+    <!-- Using negative margins -->
+    <div class="negative">
+      This div demonstrates negative margins (-20px), pulling it closer to
+      adjacent elements.
+    </div>
+
+    <br />
+    <!-- Using auto margins for centering -->
+    <button class="center-button">Centered Button</button>
+
+    <!-- Documentation of Findings:
+       1. The .box element, using shorthand (20px), provided a consistent, even spacing around the element.
+       2. The .para element, using individual margin values, allowed different spacing on each side, creating a distinct layout.
+       3. The .negative element shows how negative margins can reduce space or overlap elements, which requires careful use.
+       4. The .center-button element uses auto margins (with a defined width) to center itself horizontally within its container.
+       
+       Challenges:
+       - Margin collapsing: Vertical margins between block elements can collapse, resulting in less spacing than expected.
+       - Consistency: Fine-tuning individual margin values was necessary to achieve a balanced layout.
+  --></body>
+</html>

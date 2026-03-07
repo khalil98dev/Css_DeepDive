@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Percentage Example</title>
+    <style>
+      .container {
+        width: 80%;
+        margin: 0 auto;
+        background: #c8e6c9;
+      }
+      .percent-box {
+        width: 50%; /* 50% of the container's width */
+        padding: 2%; /* 2% of the container's width */
+        background: #a5d6a7;
+        border: 2px solid #2e7d32;
+        margin: 20px auto;
+        text-align: center;
+      }
+
+      td {
+        height: 100px;
+      }
+
+      .img {
+        border-radius: 8px;
+        background-image: url("../Colors Css/Image.jpg");
+        height: 80%;
+        background-size: cover;
+        width: 95%;
+        margin: auto auto;
+      }
+
+      span {
+        display: block;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="percent-box">50% width, 2% padding</div>
+
+      <table border="1" width="100%">
+        <thead>
+          <th width="20%">First name</th>
+          <th width="20%">Last name</th>
+          <th width="60%">Email</th>
+        </thead>
+        <tbody>
+          <tr>
+            <td>khalil</td>
+            <td>Bachir</td>
+            <td>
+              <div class="img"></div>
+              <span>khalil@gmail.com</span>
+            </td>
+          </tr>
+          <tr>
+            <td>Zaid</td>
+            <td>kebab</td>
+            <td><span>Zaid@gmail.com</span></td>
+          </tr>
+        </tbody>
+
+        <tr>
+          <td>oussama</td>
+          <td>ghoul</td>
+          <td><span>ghoul@gmail.com</span></td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
