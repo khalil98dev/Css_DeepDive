@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button Shodow</title>
+  </head>
+  <body>
+    <style>
+      .btnShodow {
+        background-color: #333;
+        color: #d8d1d1;
+        box-shadow: 5px 5px 10px 5px #5a5959;
+      }
+      .btnShodow:hover {
+        box-shadow:
+          0 2px 5px rgba(0, 0, 0, 0.2),
+          0 10px 15px rgba(0, 0, 0, 0.3);
+      }
+      span {
+        font-size: 3rem;
+        color: #333;
+        background-color: transparent;
+        text-shadow: 2px 2px 6px #5f5c5c;
+      }
+
+      input {
+        box-shadow: 1px 1px 1px rgb(69, 7, 185) inset;
+        outline: none;
+      }
+    </style>
+    <h1><span>Hello CSS</span></h1>
+    <button class="btn btnShodow">Button</button>
+    <input type="text" />
+  </body>
+</html>

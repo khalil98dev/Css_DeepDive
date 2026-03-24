@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      header {
+        position: sticky;
+        top: 0;
+      }
+      .Gallery {
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin: -0.5rem;
+        background-color: rgb(226, 155, 62);
+        border-radius: 1rem;
+      }
+      .Gallery img {
+        background-size: cover;
+        flex: 1 1 calc(33%-1rem);
+        margin: 0.5rem;
+        border-radius: 1rem;
+        max-width: 100%; /* ensure images don’t overflow */
+
+        height: auto;
+        display: block;
+      }
+      .logo {
+        height: 5rem;
+        background: url("../../Colors/Image.jpg") no-repeat center;
+        background-size: cover;
+        width: 5rem;
+        border-radius: 50%;
+      }
+
+      .site-footer {
+        display: flex;
+        align-items: stretch;
+        gap: 1rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 2rem;
+        background-color: #333;
+        color: aliceblue;
+        margin: 0.5rem;
+
+        justify-content: space-around;
+      }
+      .footer-col {
+        flex: 1 1 calc(33% - 1rem);
+      }
+
+      .list-conatiner {
+        display: flex;
+        justify-items: center;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 1.5rem;
+        gap: 1rem;
+        background-color: #222121;
+        color: rgb(228, 233, 236);
+      }
+
+      .list-col {
+        list-style: none;
+        padding: 1rem;
+        flex: 1 1 calc(0% - 1rem);
+        display: block;
+        text-align: center;
+      }
+
+      .list-col:hover {
+        background-color: #3d3b3b;
+        border-radius: 0.5rem;
+        outline: 1px solid #a58888;
+        cursor: pointer;
+      }
+
+      @media (max-width: 700px) {
+        .site-footer {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .list-conatiner {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .list-col {
+          flex: 1 1 calc(100% -1rem);
+        }
+      }
+
+      @media (max-width: 500px) {
+        .site-footer {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .list-conatiner {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .list-col {
+          flex: 1 1 calc(100% -1rem);
+        }
+        .avatar {
+          flex: 1 1 calc(100% -1rem);
+        }
+      }
+    </style>
+    <header>
+      <nav class="list-conatiner">
+        <li class="list-col">Home</li>
+        <li class="list-col">About</li>
+        <li class="list-col">Selleing</li>
+        <li class="list-col">Orders</li>
+        <li class="list-col">Payements</li>
+        <li class="list-col">Stock</li>
+      </nav>
+    </header>
+    <div class="Gallery">
+      <img class="avatar" src="../../Images/300.jpg" />
+      <img class="avatar" src="../../Images/302.jpg" />
+      <img class="avatar" src="../../Images/303.jpg" />
+      <img class="avatar" src="../../Images/304.jpg" />
+      <img class="avatar" src="../../Images/305.jpg" />
+      <img class="avatar" src="../../Images/306.jpg" />
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-col">
+        <p>All Right reserved 2026</p>
+      </div>
+
+      <div class="footer-col">
+        <img class="logo" />
+      </div>
+      <div class="footer-col">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis,
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

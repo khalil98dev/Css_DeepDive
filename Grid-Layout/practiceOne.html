@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      footer,
+      header,
+      section {
+        padding: 1.2rem;
+      }
+
+      body {
+        display: grid;
+        grid-template-columns: 150px 1fr 80px;
+        grid-template-rows: 100px 1fr 80px;
+
+        gap: 1rem;
+        grid-template-areas:
+          "header header header"
+          "sidbar main adv "
+          "footer footer footer ";
+
+        min-height: 100vh;
+      }
+      .header {
+        grid-area: header;
+        background-color: blueviolet;
+        padding: 1.5rem;
+        justify-content: center;
+        justify-items: center;
+      }
+      .sid-bar {
+        grid-area: sidbar;
+        background-color: rgb(46, 43, 226);
+      }
+
+      .sid-bar a {
+        text-decoration: none;
+        color: aliceblue;
+        display: flex;
+        padding: 1.5rem;
+        flex: 1 1 calc(50% -1rem);
+      }
+
+      .sid-bar ul {
+        display: flex;
+        flex-direction: column;
+        place-items: center center;
+      }
+
+      .sid-bar li {
+        list-style: none;
+      }
+
+      .sid-bar a:hover {
+        background-color: rgb(69, 66, 248);
+        border-radius: 4px;
+      }
+
+      .mainContent {
+        grid-area: main;
+        place-items: stretch stretch;
+        background-color: aqua;
+      }
+
+      .footer {
+        grid-area: footer;
+        background-color: rgb(160, 16, 76);
+
+        display: flex;
+        justify-content: center;
+      }
+      .adv {
+        grid-area: adv;
+        background-color: rgb(16, 160, 117);
+      }
+    </style>
+    <header class="header">
+      <div>header</div>
+    </header>
+    <div class="sid-bar">
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Account</a></li>
+        <li><a href="">Sellings</a></li>
+        <li><a href="">Payements</a></li>
+        <li><a href="">Orders</a></li>
+        <li><a href="">About</a></li>
+      </ul>
+    </div>
+
+    <section class="mainContent">
+      <div></div>
+    </section>
+
+    <div class="adv"></div>
+    <footer class="footer">
+      <div>Fotter @2026</div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      .box1 {
+        box-sizing: content-box;
+        width: 200px;
+        height: auto;
+        padding: 15px;
+        border: 5px solid #ff1ff1;
+        text-align: center;
+        margin: 30px;
+      }
+      .box2 {
+        box-sizing: border-box;
+        width: 200px;
+        height: auto;
+        padding: 15px;
+        border: 5px solid #333253;
+        text-align: center;
+        margin: 30px;
+      }
+    </style>
+    <div class="box1">
+      this is a Content Box So, the full width equals to width(content)+ 30
+      padding + 10 border = 240px margin not mesured
+    </div>
+
+    <div class="box2">
+      this is a Border Box So, the Contecnt width equals to Full width - 30
+      padding - 10 border = 160px margin not mesured
+    </div>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      header {
+        position: sticky;
+        top: 0;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: white;
+        padding: 0.3rem 0.6rem;
+        display: inline-block;
+      }
+
+      ul li {
+        list-style: none;
+        display: inline-block;
+        padding: 1.2rem;
+        color: aliceblue;
+        background-color: #313131;
+      }
+
+      ul li :hover {
+        display: block;
+      }
+
+      nav a:hover {
+        background: #555;
+        border-radius: 3px;
+      }
+      nav li:last-child {
+        margin-right: 0;
+      }
+
+      nav ul {
+        list-style: none;
+        background: #333;
+        padding: 0;
+      }
+    </style>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#Clients">Clients</a></li>
+          <li><a href="#Orders">Orders</a></li>
+          <li><a href="#Payments">Payments</a></li>
+          <li><a href="#Stock">Stock</a></li>
+        </ul>
+      </nav>
+    </header>
+  </body>
+</html>

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Shapes</title>
+  </head>
+
+  <body>
+    <style>
+      .main-section {
+        display: flex;
+        margin: 1.5rem;
+        background-color: #eee;
+        border-radius: 0.8rem;
+        justify-items: center;
+        padding: 1rem;
+        max-width: 100%;
+        gap: 2rem;
+        justify-content: space-around;
+      }
+
+      .content {
+        display: block;
+      }
+      .img-Circle {
+        border-radius: 50%;
+      }
+      .img-Circle-Clip {
+        clip-path: circle(50%);
+      }
+      .img-Elipse {
+        height: 250px;
+        width: 350px;
+        border-radius: 50%;
+      }
+
+      .img-Elipse-Clip {
+        height: 350px;
+        width: 350px;
+        clip-path: ellipse(40% 50%);
+      }
+
+      .img-Elipse-Clip-Wrap {
+        flex-wrap: wrap;
+        justify-self: start;
+        clip-path: ellipse(50% 50%);
+        shape-outside: ellipse(40% 50%);
+      }
+      .wrap {
+        display: block;
+        justify-content: start;
+        justify-items: start;
+      }
+      .demo {
+        display: flex;
+        flex-wrap: nowrap;
+
+        align-items: center;
+        justify-items: center;
+      }
+
+      .shape-Container {
+        float: left;
+
+        clip-path: ellipse(20% 50%);
+        shape-outside: ellipse(20% 50%);
+        shape-margin: 1rem;
+      }
+
+      .shape-container img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+      section {
+        margin-bottom: 3rem;
+        background: #fff;
+        padding: 1rem;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      }
+      .ellipseRight-img {
+        height: 300px;
+        width: 300px;
+        clip-path: circle(80% at Right);
+      }
+
+      .ellipseLeft-img {
+        height: 300px;
+        width: 300px;
+        clip-path: circle(50% at Left);
+      }
+
+      .triangle {
+        height: 300px;
+        width: 300px;
+        clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+      }
+      .star {
+        height: 300px;
+        width: 300px;
+        clip-path: polygon(50% 0%, 60% 25%, 100% 50%, 100%);
+      }
+    </style>
+    <h1>Image Shapes Clipa path and Border Radius</h1>
+
+    <section class="main-section">
+      <div class="content">
+        <h2>Circle Using Border radius</h2>
+        <div class="demo">
+          <img class="img-Circle" src="../Images/300.jpg" alt="koko" />
+        </div>
+      </div>
+
+      <div class="content">
+        <h2>Circle Using Clip-Path</h2>
+        <div class="demo">
+          <img class="img-Circle-Clip" src="../Images/300.jpg" alt="koko" />
+        </div>
+      </div>
+    </section>
+
+    <section class="main-section">
+      <div class="content">
+        <h2>Elipse Using Border radius</h2>
+        <div class="demo">
+          <img class="img-Elipse" src="../Images/300.jpg" alt="koko" />
+        </div>
+      </div>
+
+      <div class="content">
+        <h2>Elipse Using Clip-Path</h2>
+        <div class="demo">
+          <img class="img-Elipse-Clip" src="../Images/300.jpg" alt="koko" />
+        </div>
+      </div>
+    </section>
+
+    <section class="clearfix">
+      <h2>Wrap Circle image</h2>
+      <div class="shape-Container">
+        <img class="img-Elipse-Clip-Wrap" src="../Images/300.jpg" alt="koko" />
+      </div>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque
+        quisquam consequuntur voluptas iusto provident soluta laudantium, iure
+        animi mollitia at culpa ullam adipisci nobis, alias ad commodi dolorum
+        nulla qui. Neque laboriosam vero adipisci. Molestiae vel eveniet iste
+        voluptatem ea quae asperiores non est soluta fugit possimus repellat,
+        placeat quidem facilis omnis, at, aliquid quod. Dolor natus sequi
+        laudantium aspernatur tempore nemo molestias! Totam quibusdam
+        exercitationem quae minus perspiciatis nulla aspernatur cumque,
+        consequatur omnis in obcaecati nam earum delectus ducimus, deserunt
+        eligendi, natus sequi modi sed facere reprehenderit. Culpa at
+        voluptatibus tempore alias amet dolore eveniet ipsum commodi iusto
+        similique fuga molestiae praesentium dolores, rerum, neque omnis est id,
+        ut quos nam facilis aut numquam! Ducimus eveniet maiores nobis
+        temporibus facere. Ut dolor rerum consequuntur, perferendis maiores
+        ullam deserunt cupiditate reiciendis. Nobis minima rem incidunt
+        perferendis, saepe officia qui eos perspiciatis deleniti est corrupti
+        mollitia quaerat atque, molestias culpa neque tempora veritatis ullam
+        necessitatibus unde. Eligendi nobis ex aspernatur magni rerum enim sequi
+        aperiam molestiae vero, quam, earum minima molestias deleniti
+        repellendus amet non placeat explicabo, a quasi. Vitae veniam iusto
+        commodi cum, similique dolores voluptates laborum, a nam maiores
+        possimus adipisci minima. Amet aut voluptatibus error officia recusandae
+        quidem ut corporis in assumenda aspernatur porro, cumque animi mollitia
+        quod doloremque omnis ipsam adipisci vel voluptate ab veniam ullam eos
+        officiis itaque! Inventore quasi ullam aspernatur quibusdam
+        reprehenderit laudantium vel voluptatibus ex aperiam quisquam numquam
+        asperiores tenetur quae excepturi, sunt dolore officia fugit iusto!
+        Excepturi eligendi fuga dolores quas eos.
+      </p>
+    </section>
+
+    <section>
+      <h2>Left - Right Circle using Clip Path</h2>
+      <div class="content">
+        <h2>Elipse Using Border radius</h2>
+        <div class="demo">
+          <img class="ellipseRight-img" src="../Images/300.jpg" alt="koko" />
+        </div>
+      </div>
+
+      <div class="content">
+        <h2>Elipse Using Clip-Path</h2>
+        <div class="demo">
+          <img class="ellipseLeft-img" src="../Images/300.jpg" alt="koko" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>C.1) Polygon via <code>clip-path</code></h2>
+      <p class="label">
+        Clip an image into a hexagon shape using a four-point
+        <code>polygon()</code>.
+      </p>
+      <div class="demo">
+        <img class="Polygon" src="../Images/305.jpg" alt="Hexagon Example" />
+      </div>
+    </section>
+
+    <section>
+      <h2>F) Triangle via <code>clip-path</code></h2>
+      <p class="label">
+        Clip an image into a triangle shape using a three-point
+        <code>polygon()</code>.
+      </p>
+      <div class="demo">
+        <img class="triangle" src="../Images/305.jpg" alt="Triangle Example" />
+      </div>
+    </section>
+
+    <section>
+      <h2>G) Star via <code>clip-path</code></h2>
+      <p class="label">
+        Create a star shape using a ten-point <code>polygon()</code>.
+      </p>
+      <div class="demo">
+        <img class="star" src="../Images/303.jpg" alt="Star Example" />
+      </div>
+    </section>
+  </body>
+</html>
